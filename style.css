@@ -3,7 +3,7 @@
 }
 body{
     background-color: hsl(0, 0%, 8%);
-    font-family: inter;
+    font-family: 'Inter';
     color: hsl(0, 0%, 100%);
     display: flex;
     gap: 10px;
@@ -57,4 +57,12 @@ p{
 button:hover{
     background-color: hsl(75, 94%, 57%);
     color: hsl(0, 0%, 20%);
+}
+@media (max-width: 600px){
+    .profile-card{
+        border-radius: 15px;
+    }
+    footer{
+        font-size: 11px;
+    }
 }
